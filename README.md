@@ -12,7 +12,7 @@ Il faut Windows 10 ou 11.
 
 ## Ce qui reste chez toi
 
-Ton arbre et tes photos sont dans le dossier **Mon arbre** de tes Documents. L'application n'en envoie rien. À l'ouverture, elle demande seulement à cette page s'il y a une nouvelle version.
+Ton arbre et tes photos sont dans le dossier **Mon arbre** de tes Documents. L'application n'en envoie rien. À l'ouverture, elle lit seulement cette page : y a-t-il une nouvelle version, et des images pour tes villages ?
 
 ## Ce qui a changé
 
