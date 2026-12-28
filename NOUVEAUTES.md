@@ -2,6 +2,10 @@
 
 Ce que la personne lit avant d'installer. Une ligne par chose qui change pour elle, sans mot technique.
 
+## 0.1.6 (28 décembre 2026)
+
+- L'atelier « Créer un tableau » s'ouvre de nouveau. Il se bloquait quand on choisissait « Un village »
+
 ## 0.1.5 (28 décembre 2026)
 
 - Dans « Lieux », une vraie carte gravée : tes villages se posent dessus tout seuls. Trois gravures au choix, dans « Montrer »
