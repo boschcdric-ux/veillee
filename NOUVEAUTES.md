@@ -2,6 +2,17 @@
 
 Ce que la personne lit avant d'installer. Une ligne par chose qui change pour elle, sans mot technique.
 
+## 0.1.8 (30 décembre 2026)
+
+- Tes sauvegardes sont plus solides. Si des fiches disparaissent sans que tu l'aies voulu, l'application le voit, le dit, et garde la bonne copie
+- Tes photos, tes papiers et tes souvenirs sont maintenant copiés aussi. Pense à recopier « Mon arbre » sur une clé USB une fois par mois
+- La recherche trouve tout : les personnes, les lieux, les récits et les actes, même avec une petite faute
+- « Texte plus grand » est dans les Réglages
+- Les récits s'ouvrent avec leurs paysages, et chacun en propose un autre à la fin
+- L'écran « Famille » commence par tes proches, pendus à une branche
+- Quand personne ne touche à rien, le vent s'endort, pour ne pas user la batterie
+- Beaucoup de petites réparations : les fiches se lisent mieux, et rien ne dépasse sur un petit écran
+
 ## 0.1.7 (29 décembre 2026)
 
 - L'arbre est redessiné : un vrai arbre, avec son tronc et sa couronne, où les branches ne se croisent plus. Il est plein même quand tu ne connais que quelques personnes
