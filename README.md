@@ -12,7 +12,7 @@ Il faut Windows 10 ou 11.
 
 ## Ce qui reste chez toi
 
-Ton arbre et tes photos sont dans le dossier **Mon arbre** de tes Documents. L'application n'en envoie rien. À l'ouverture, elle lit seulement cette page : y a-t-il une nouvelle version, et des images pour tes villages ?
+Ton arbre et tes photos sont dans le dossier **Mon arbre** de tes Documents. L'application n'en envoie rien. À l'ouverture, elle lit seulement cette page : y a-t-il une nouvelle version, et des images pour tes villages ? Si ta famille a vécu hors de France, elle lit aussi la forme des montagnes de cette contrée, sur un site public, pour dessiner la carte. Aucun nom ni village n'est écrit dans cette demande.
 
 ## Ce qui a changé
 

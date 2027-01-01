@@ -2,6 +2,17 @@
 
 Ce que la personne lit avant d'installer. Une ligne par chose qui change pour elle, sans mot technique.
 
+## 0.1.9 (1er janvier 2027)
+
+- Ton arbre se dessine maintenant tout seul, avec tout le monde dessus, même au-delà de six générations. Une branche très longue, un seul côté connu, des centaines d'ancêtres : il s'adapte à ta famille
+- Il se redessine à chaque nouvel ancêtre, pendant que tu lis. Tu n'as rien à faire, et Claude non plus. Cela prend quelques minutes, et plus longtemps pour une très grande famille
+- C'est vrai dans les six décors. Celui que tu regardes passe en premier
+- Touche une branche à trouver, même sur ton arbre à toi : l'application te dit par où commencer
+- Ce nouvel arbre s'imprime aussi, jusqu'en grande taille
+- Les cartes se dessinent seules, dans le monde entier. Dès qu'un lieu est noté hors de France, l'application grave la carte de son pays et celle de ses environs, avec les montagnes, les rivières et les villes, et pose ton village dessus
+- Une famille venue de plusieurs pays a aussi une carte qui les montre tous ensemble. Chaque carte existe dans les trois styles, et s'imprime en grand
+- Les cartes viennent après l'arbre, quelques minutes chacune. La première fois, il faut Internet pour lire la forme des montagnes ; ensuite, la carte reste sur ton ordinateur
+
 ## 0.1.8 (30 décembre 2026)
 
 - Tes sauvegardes sont plus solides. Si des fiches disparaissent sans que tu l'aies voulu, l'application le voit, le dit, et garde la bonne copie
